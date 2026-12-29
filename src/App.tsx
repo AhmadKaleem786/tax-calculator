@@ -15,7 +15,7 @@ type Calculation = {
 
 const money = new Intl.NumberFormat('en-PK', { maximumFractionDigits: 0 })
 const formatPkr = (value: number) => `PKR ${money.format(Math.round(value))}`
-const parseAmount = (value: string) => Number(value.replaceAll(',', '').trim())
+const parseAmount = (value: string) => Number(value.replace(/,/g, '').trim())
 const inputDisplay = (value: string) => {
   const digits = value.replace(/[^\d]/g, '')
   return digits ? money.format(Number(digits)) : ''

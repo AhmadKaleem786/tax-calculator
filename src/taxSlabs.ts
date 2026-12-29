@@ -25,7 +25,7 @@ export const taxSource = {
 /** Income tax payable on annual taxable salary, using the applicable marginal band. */
 export function calculateAnnualTax(income: number): number {
   if (income <= 600_000) return 0
-  let slab = taxSlabs[0]
+  let slab: (typeof taxSlabs)[number] = taxSlabs[0]
   for (const candidate of taxSlabs) {
     if (income > candidate.threshold) slab = candidate
     else break
