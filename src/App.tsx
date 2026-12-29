@@ -97,8 +97,9 @@ function App() {
     <main className="page-shell">
       <nav className="topbar" aria-label="Main">
         <a className="brand" href="#top" aria-label="OGDCL tax calculator home">
-          <span className="brand-mark" aria-hidden="true"><span>O</span></span>
-          <span className="brand-copy"><strong>OGDCL</strong><small>EMPLOYEE TOOLS</small></span>
+          <img className="brand-logo" src="/ogdc-logo.avif" alt="OGDC — the energy" />
+          <span className="brand-divider" aria-hidden="true" />
+          <span className="brand-copy"><strong>ADDITIONAL TAX</strong><small>EMPLOYEE CALCULATOR</small></span>
         </a>
         <span className="topbar-note"><span className="live-dot" /> Personal finance · Tax year 2026–27</span>
       </nav>
